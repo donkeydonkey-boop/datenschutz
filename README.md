@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Privacy policy for Doppelkopf Trainer, Skat Trainer, MaLamp and Paper Blocks (Android), served with GitHub Pages.
+Privacy policy for Doppelkopf Trainer, Skat Trainer and MaLamp (Android), served with GitHub Pages.
 
 - `index.html`: German version, the address to enter in Google Play Console
 - `en.html`: English version. Change both together.
